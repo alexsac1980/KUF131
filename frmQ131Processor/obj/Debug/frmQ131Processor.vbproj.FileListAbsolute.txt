@@ -1,0 +1,12 @@
+P:\alexs\ק131\frmQ131Processor\bin\Debug\frmQ131Processor.exe.config
+P:\alexs\ק131\frmQ131Processor\bin\Debug\frmQ131Processor.exe
+P:\alexs\ק131\frmQ131Processor\bin\Debug\frmQ131Processor.pdb
+P:\alexs\ק131\frmQ131Processor\bin\Debug\frmQ131Processor.xml
+P:\alexs\ק131\frmQ131Processor\obj\Debug\frmQ131Processor.Resources.resources
+P:\alexs\ק131\frmQ131Processor\obj\Debug\frmQ131Processor.vbproj.GenerateResource.cache
+P:\alexs\ק131\frmQ131Processor\obj\Debug\frmQ131Processor.vbproj.CoreCompileInputs.cache
+P:\alexs\ק131\frmQ131Processor\obj\Debug\frmQ131Processor.exe
+P:\alexs\ק131\frmQ131Processor\obj\Debug\frmQ131Processor.xml
+P:\alexs\ק131\frmQ131Processor\obj\Debug\frmQ131Processor.pdb
+P:\alexs\ק131\frmQ131Processor\obj\Debug\frmQ131Processor.vbproj.AssemblyReference.cache
+P:\alexs\ק131\frmQ131Processor\obj\Debug\frmQ131Processor.Form1.resources
